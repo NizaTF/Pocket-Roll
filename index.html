@@ -32,5 +32,24 @@
   <body class="bg-[#F6F7F9] text-neutral-900 dark:bg-[#0D0F12] dark:text-neutral-100 antialiased selection:bg-blue-600/20">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && root.childElementCount === 0 && location.hostname.indexOf('github.io') !== -1) {
+          root.innerHTML =
+            '<div style="max-width:440px;margin:64px auto;padding:24px;font-family:system-ui,sans-serif;background:#fff;border:1px solid #e5e7eb;border-radius:16px;color:#111827">' +
+            '<h1 style="font-size:18px;font-weight:700;margin:0 0 8px">Pocket Roll</h1>' +
+            '<p style="font-size:14px;line-height:1.5;color:#4b5563;margin:0 0 12px">' +
+            'GitHub Pages está sirviendo el código fuente sin compilar. Activa la compilación automática en tu repositorio:' +
+            '</p>' +
+            '<ol style="font-size:13px;line-height:1.6;color:#374151;padding-left:18px;margin:0">' +
+            '<li>Ve a <strong>Settings &rarr; Pages</strong> en GitHub.</li>' +
+            '<li>En <strong>Build and deployment &rarr; Source</strong>, selecciona <strong>GitHub Actions</strong>.</li>' +
+            '<li>Espera 1 minuto a que termine el workflow <em>Deploy to GitHub Pages</em> y recarga.</li>' +
+            '</ol>' +
+            '</div>';
+        }
+      }, 2500);
+    </script>
   </body>
 </html>
