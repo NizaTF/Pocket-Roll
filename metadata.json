@@ -1,0 +1,6 @@
+{
+  "name": "Carrusel Fondos Android",
+  "description": "App gratuita para gestionar fondos de pantalla en carrusel desde tu carpeta, con encuadre manual o IA, sincronización automática, mejora de calidad y extensión de imagen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
