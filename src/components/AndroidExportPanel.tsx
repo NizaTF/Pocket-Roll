@@ -158,47 +158,56 @@ export const AndroidExportPanel: React.FC = () => {
 
   return (
     <div className="space-y-6">
+      {/* Real Android APK (changes real home & lock screen wallpaper) */}
+      <div className="rounded-2xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/25 p-6">
+        <h2 className="text-lg font-semibold text-neutral-900 dark:text-neutral-100">
+          APK Nativo Pocket Roll (cambia el fondo real de tu móvil)
+        </h2>
+        <p className="mt-1.5 text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+          Por seguridad de Android, ninguna página web ni PWA puede cambiar el fondo del sistema desde el navegador.
+          Por eso el proyecto incluye la app nativa completa en <code className="font-mono-tabular text-xs">android-app/</code> y un flujo automático en GitHub que compila el archivo <strong>PocketRoll.apk</strong> listo para instalar en tu teléfono.
+        </p>
+        <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-blue-200/70 dark:border-blue-900/50">
+          <div>
+            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
+              1. Sube el repo a GitHub
+            </div>
+            <p className="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
+              GitHub Actions compilará automáticamente el proyecto Android sin necesidad de tener PC.
+            </p>
+          </div>
+          <div>
+            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
+              2. Descarga PocketRoll.apk
+            </div>
+            <p className="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
+              En tu repositorio ve a Actions → Build Android APK → descarga PocketRoll-Android-APK e instálalo.
+            </p>
+          </div>
+          <div>
+            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
+              3. Activa tu fondo real
+            </div>
+            <p className="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
+              Elige tu carpeta, ajusta el encuadre y pulsa Activar carrusel como fondo real (doble toque incluido).
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Install as Android App (PWA) */}
       <div className="rounded-2xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-[#161A20] p-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <h2 className="text-lg font-semibold text-neutral-900 dark:text-neutral-100">
-              Instalar en tu Android (100% gratis)
+              Versión web instalable (PWA)
             </h2>
             <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
-              Úsala como aplicación en pantalla completa en tu móvil. Compatible con carpetas locales,
-              encuadre táctil, mejora de calidad y sincronización automática.
+              Úsala también sin conexión como herramienta para preparar encuadres, mejorar calidad a HD y extender fotos horizontales.
             </p>
           </div>
           <div className="shrink-0">
             <PWAInstallButton />
-          </div>
-        </div>
-
-        <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-5 border-t border-neutral-100 dark:border-neutral-800">
-          <div>
-            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
-              1. Abre en Chrome (Android)
-            </div>
-            <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-              Pulsa Instalar app o el menú de Chrome y elige Añadir a pantalla de inicio.
-            </p>
-          </div>
-          <div>
-            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
-              2. Conecta tu carpeta
-            </div>
-            <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-              Al abrirla fuera del navegador, cualquier foto nueva o borrada se sincroniza directo con tu carpeta.
-            </p>
-          </div>
-          <div>
-            <div className="text-xs font-semibold text-neutral-900 dark:text-neutral-100">
-              3. Edita sin límites
-            </div>
-            <p className="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-              Recorta, mejora a HD y extiende fotos horizontales a 9:16 gratis en tu teléfono.
-            </p>
           </div>
         </div>
       </div>

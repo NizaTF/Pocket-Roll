@@ -1,0 +1,1 @@
+# Pocket Roll proguard rules
